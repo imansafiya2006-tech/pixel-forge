@@ -71,7 +71,7 @@ transition: color 0.3s ease;
     margin-right: 1rem;
     border-radius: 20px;
     font-weight: 500;
-    transition: all o.001s ease;
+    transition: all 0.3s ease;
     cursor: pointer;
 }
 .btn.primary{
