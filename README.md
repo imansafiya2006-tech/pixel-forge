@@ -19,4 +19,5 @@ Experience with cloning and modifying a website
 *HTML , CSS ,VS Code.
 
 #live project here:
-file:///C:/Users/Admin/OneDrive/Desktop/pixel%20forge/index.html#About%20Me
+https://imansafiya2006-tech.github.io/pixel-forge/
+
