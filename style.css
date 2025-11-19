@@ -1,0 +1,138 @@
+/* Global */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+/* HERO SECTION */
+.hero {
+    background: #f2f1ee;
+    padding: 120px 10%;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-text h3 {
+    font-size: 1.3rem;
+    color: #666;
+    margin-top: 10px;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.primary {
+    background: black;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid black;
+    color: black;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ABOUT SECTION */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* EXPERIENCE + EDUCATION */
+.exp-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.exp-left {
+    font-weight: bold;
+    color: #555;
+}
+
+.exp-right h3 {
+    margin-bottom: 5px;
+}
+
+/* SKILLS */
+.skills-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* PORTFOLIO */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: #ddd;
+    height: 200px;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+
+    .hero-grid,
+    .exp-grid,
+    .about-grid,
+    .skills-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
